@@ -1,4 +1,4 @@
-# 免费QV2ray节点 - 12月3日19.1M/S|免费Singbox节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点订阅机场分享  更新时间 2026-12-03 10:26:00
+# 免费QV2ray节点 - 12月17日21.6M/S|免费V2ray节点/SSR节点/Clash节点/Singbox节点/Shadowrocket节点订阅机场分享  更新时间 2026-12-17 10:08:38
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freeqv2ray.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freeqv2ray.github.io/uploads/2026/12/0-20261203.yaml
-- https://freeqv2ray.github.io/uploads/2026/12/1-20261203.yaml
-- https://freeqv2ray.github.io/uploads/2026/12/2-20261203.yaml
-- https://freeqv2ray.github.io/uploads/2026/12/3-20261203.yaml
-- https://freeqv2ray.github.io/uploads/2026/12/4-20261203.yaml
+- https://freeqv2ray.github.io/uploads/2026/12/0-20261217.yaml
+- https://freeqv2ray.github.io/uploads/2026/12/1-20261217.yaml
+- https://freeqv2ray.github.io/uploads/2026/12/2-20261217.yaml
+- https://freeqv2ray.github.io/uploads/2026/12/3-20261217.yaml
+- https://freeqv2ray.github.io/uploads/2026/12/4-20261217.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freeqv2ray.github.io/uploads/2026/12/0-20261203.txt
-- https://freeqv2ray.github.io/uploads/2026/12/1-20261203.txt
-- https://freeqv2ray.github.io/uploads/2026/12/2-20261203.txt
-- https://freeqv2ray.github.io/uploads/2026/12/3-20261203.txt
-- https://freeqv2ray.github.io/uploads/2026/12/4-20261203.txt
+- https://freeqv2ray.github.io/uploads/2026/12/0-20261217.txt
+- https://freeqv2ray.github.io/uploads/2026/12/1-20261217.txt
+- https://freeqv2ray.github.io/uploads/2026/12/2-20261217.txt
+- https://freeqv2ray.github.io/uploads/2026/12/3-20261217.txt
+- https://freeqv2ray.github.io/uploads/2026/12/4-20261217.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freeqv2ray.github.io/uploads/2026/12/20261203.json
+- https://freeqv2ray.github.io/uploads/2026/12/20261217.json
 
 ## 更多Clash节点订阅 ：
 
